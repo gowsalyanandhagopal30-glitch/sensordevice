@@ -176,7 +176,8 @@ activity_main.xml
 ## OUTPUT
 
 
-<img width="1212" height="642" alt="Screenshot 2026-12-06 133851" src="https://github.com/user-attachments/assets/21e54c89-b1b3-417e-97c7-2d46b64bd694" />
+<img width="1212" height="710" alt="Screenshot 2026-12-06 134545" src="https://github.com/user-attachments/assets/972d2925-6d7d-42d3-9ef8-d094a8ad842d" />
+
 
 
 
